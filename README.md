@@ -1,11 +1,11 @@
 # Hello, I'm Callisto
 <a href="https://www.linkedin.com/in/callisto-rizzo"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-IT Specialist with strong technical support experience and hands-on experience guiding technicians.  Known for having reliable ticket quality, steady workflow and keeping operations steady during high-volume periods. Experienced in guiding peers, decisive troubleshooting, clear communication, and maintaining SLA discipline across the board. Ready to step into a team lead role that requires consistency, accountability, communication and hands-on support. 
+IT Specialist with strong technical support experience and a consistent record of resolving higher-level issues efficiently. Known for reliable ticket quality, steady workflow, and SLA discipline across high-volume environments. Skilled at breaking down technical problems and communicating clear solutions to end users and peers. A go-to resource for peers when they need support. Brings consistency, accountability, and a hands-on approach to every environment. 
 
 ## Objective
 
-Focused on moving into an Endpoint Administrator role where I can manage devices, strengthen security configurations, streamline deployment processes, and support a modern, scalable endpoint environment. Looking to apply my troubleshooting background and workflow improvement skills to maintain stable systems, drive consistency, and keep users running without disruption.
+Endpoint-focused IT professional transitioning into device management and administration. Experienced in troubleshooting, security hardening, and process improvement with a focus on keeping systems stable and users unblocked. Skilled in Intune, Active Directory, Azure, Microsoft Admin Center, and Purview.
 
 ## Skills
 
@@ -18,6 +18,13 @@ Focused on moving into an Endpoint Administrator role where I can manage devices
 | Data Privacy & Local Security Implementation         | <a href="https://github.com/CallistoRizzo/AI-Virtual-Assistant/tree/main">AI Virtual Assistant</a>|
 | Cloud Infrastructure Design & Security |  <a href="https://github.com/CallistoRizzo/Cloud-Infrastructure/tree/main">Cloud Infrastructure</a>|
 
+## Certifications
+
+<div>
+<img src="https://img.shields.io/badge/-AZ--900-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" />
+<img src="https://img.shields.io/badge/-AB--900-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" />
+</div>
+
 ## Tools
 
 ### Cloud
@@ -29,6 +36,7 @@ Focused on moving into an Endpoint Administrator role where I can manage devices
 
 ### Virtualization
 <div>
+    <img src="https://img.shields.io/badge/-VMware-607078?&style=for-the-badge&logo=vmware&logoColor=white" />
     <img src="https://img.shields.io/badge/-Hyper--V-0078D7?&style=for-the-badge&logo=microsoft&logoColor=white" />
     <img src="https://img.shields.io/badge/-Docker-2496ED?&style=for-the-badge&logo=docker&logoColor=white" />
     <img src="https://img.shields.io/badge/-Citrix-00ADEF?&style=for-the-badge&logo=citrix&logoColor=white" />
@@ -39,16 +47,9 @@ Focused on moving into an Endpoint Administrator role where I can manage devices
     <img src="https://img.shields.io/badge/-Microsoft%20365-00A4EF?&style=for-the-badge&logo=microsoft&logoColor=white" />
     <img src="https://img.shields.io/badge/-Active%20Directory-0078D7?&style=for-the-badge&logo=microsoft&logoColor=white" />
     <img src="https://img.shields.io/badge/-Azure%20Entra%20ID-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" />
-<img src="https://img.shields.io/badge/-Intune-0078D4?&style=for-the-badge&logo=microsoftintune&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Intune-0078D4?&style=for-the-badge&logo=microsoftintune&logoColor=white" />
     <img src="https://img.shields.io/badge/-Freshservice-0ABDE3?&style=for-the-badge&logo=freshworks&logoColor=white" />
-</div>
-
-## Certifications
-
-<div>
-<img src="https://img.shields.io/badge/-A%2B-4D4D4D?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-AZ--900-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" />
-<img src="https://img.shields.io/badge/-MD--102-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Microsoft%20Purview-6A0DAD?&style=for-the-badge&logo=microsoft&logoColor=white" />
 </div>
 
 ## Projects

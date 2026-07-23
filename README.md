@@ -1,7 +1,7 @@
 # Hello, I'm Callisto
 <a href="https://www.linkedin.com/in/callisto-rizzo"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-IT Specialist with strong technical support experience and a consistent record of resolving higher-level issues efficiently. Known for reliable ticket quality, steady workflow, and SLA discipline across high-volume environments. Skilled at breaking down technical problems and communicating clear solutions to end users and peers. A go-to resource for peers when they need support. Brings consistency, accountability, and a hands-on approach to every environment. 
+IT Specialist with a background in high-volume support environments. Go-to resource for peers, consistent on SLAs, and focused on keeping systems and users running without disruption.
 
 ## Objective
 
@@ -54,7 +54,19 @@ Endpoint-focused IT professional transitioning into device management and admini
     <img src="https://img.shields.io/badge/-Microsoft%20Purview-6A0DAD?&style=for-the-badge&logo=microsoft&logoColor=white" />
 </div>
 
-## Projects
-- <a href="https://github.com/CallistoRizzo/System-Configuration/tree/main">System Configuration</a>
-- <a href="https://github.com/CallistoRizzo/AI-Virtual-Assistant/tree/main">AI Virtual Assistant</a>
--  <a href="https://github.com/CallistoRizzo/Cloud-Infrastructure/tree/main">Cloud Infrastructure</a>
+### Scripting
+<div>
+    <img src="https://img.shields.io/badge/-PowerShell-5391FE?&style=for-the-badge&logo=powershell&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Python-3776AB?&style=for-the-badge&logo=python&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Bash-4EAA25?&style=for-the-badge&logo=gnubash&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Node.js-339933?&style=for-the-badge&logo=nodedotjs&logoColor=white" />
+</div>
+
+### Operating Systems
+<div>
+    <img src="https://img.shields.io/badge/-Windows%2010%2F11-0078D6?&style=for-the-badge&logo=windows&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Linux-FCC624?&style=for-the-badge&logo=linux&logoColor=black" />
+    <img src="https://img.shields.io/badge/-macOS-000000?&style=for-the-badge&logo=apple&logoColor=white" />
+    <img src="https://img.shields.io/badge/-iOS-000000?&style=for-the-badge&logo=apple&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Android-3DDC84?&style=for-the-badge&logo=android&logoColor=white" />
+</div>

@@ -11,12 +11,13 @@ Endpoint-focused IT professional transitioning into device management and admini
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| Multi-Printer Management System          | <a href="https://github.com/CallistoRizzo/System-Configuration/tree/main">System Configuration</a>|
 | Network Optimization for IoT Devices | <a href="https://github.com/CallistoRizzo/System-Configuration/tree/main">System Configuration</a>|
 | Offline AI Deployment & Optimization         | <a href="https://github.com/CallistoRizzo/AI-Virtual-Assistant/tree/main">AI Virtual Assistant</a>|
 | Speech Recognition & Voice Interface Development     | <a href="https://github.com/CallistoRizzo/AI-Virtual-Assistant/tree/main">AI Virtual Assistant</a>|
-| Data Privacy & Local Security Implementation         | <a href="https://github.com/CallistoRizzo/AI-Virtual-Assistant/tree/main">AI Virtual Assistant</a>|
 | Cloud Infrastructure Design & Security |  <a href="https://github.com/CallistoRizzo/Cloud-Infrastructure/tree/main">Cloud Infrastructure</a>|
+| Real-Time System Monitoring & Dashboards      | <a href="https://github.com/CallistoRizzo/Portable-Edge-Workstation/tree/main">Portable Edge Workstation</a>|
+| Prometheus & Node Exporter Integration        | <a href="https://github.com/CallistoRizzo/Portable-Edge-Workstation/tree/main">Portable Edge Workstation</a>|
+| Secure Remote Access Configuration            | <a href="https://github.com/CallistoRizzo/Portable-Edge-Workstation/tree/main">Portable Edge Workstation</a>|
 
 ## Certifications
 

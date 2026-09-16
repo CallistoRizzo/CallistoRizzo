@@ -1,5 +1,6 @@
 # Hello, I'm Callisto
 <a href="https://www.linkedin.com/in/callisto-rizzo"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://callistorizzo.github.io/Resume/"><img src="https://img.shields.io/badge/-Resume-2ea44f?&style=for-the-badge&logoColor=white" /></a>
 
 IT Specialist with a background in high-volume support environments. Go-to resource for peers, consistent on SLAs, and focused on keeping systems and users running without disruption.
 

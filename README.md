@@ -23,8 +23,8 @@ Endpoint-focused IT professional transitioning into device management and admini
 ## Certifications
 
 <div>
-<img src="https://img.shields.io/badge/-AZ--900-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" />
-<img src="https://img.shields.io/badge/-AB--900-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" />
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/CallistoRizzo/F02B190A8127A6AA?sharingId=9A48B25EE15E6D19"><img src="https://img.shields.io/badge/-AZ--900-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" /></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/CallistoRizzo/4ABAF747CDFAB5D7?sharingId=9A48B25EE15E6D19"><img src="https://img.shields.io/badge/-AB--900-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" />
 <img src="https://img.shields.io/badge/SC--900-In%20Progress-yellow?&style=for-the-badge&logo=microsoft&logoColor=white" />
 <img src="https://img.shields.io/badge/MD--102-In%20Progress-yellow?&style=for-the-badge&logo=microsoft&logoColor=white" />    
 </div>
@@ -44,6 +44,7 @@ Endpoint-focused IT professional transitioning into device management and admini
     <img src="https://img.shields.io/badge/-Hyper--V-0078D7?&style=for-the-badge&logo=microsoft&logoColor=white" />
     <img src="https://img.shields.io/badge/-Docker-2496ED?&style=for-the-badge&logo=docker&logoColor=white" />
     <img src="https://img.shields.io/badge/-Citrix-00ADEF?&style=for-the-badge&logo=citrix&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Cloudflare-F38020?&style=for-the-badge&logo=cloudflare&logoColor=white" />
 </div>
 
 ### Platforms
@@ -52,7 +53,8 @@ Endpoint-focused IT professional transitioning into device management and admini
     <img src="https://img.shields.io/badge/-Active%20Directory-0078D7?&style=for-the-badge&logo=microsoft&logoColor=white" />
     <img src="https://img.shields.io/badge/-Azure%20Entra%20ID-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" />
     <img src="https://img.shields.io/badge/-Intune-0078D4?&style=for-the-badge&logo=microsoftintune&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Freshservice-0ABDE3?&style=for-the-badge&logo=freshworks&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Freshservice-21C179?&style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Jira-0052CC?&style=for-the-badge&logo=jira&logoColor=white" />
     <img src="https://img.shields.io/badge/-Microsoft%20Purview-6A0DAD?&style=for-the-badge&logo=microsoft&logoColor=white" />
 </div>
 

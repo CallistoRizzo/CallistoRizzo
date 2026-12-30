@@ -25,8 +25,8 @@ Endpoint-focused IT professional transitioning into device management and admini
 <div>
 <a href="https://learn.microsoft.com/api/credentials/share/en-us/CallistoRizzo/F02B190A8127A6AA?sharingId=9A48B25EE15E6D19"><img src="https://img.shields.io/badge/-AZ--900-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" /></a>
 <a href="https://learn.microsoft.com/api/credentials/share/en-us/CallistoRizzo/4ABAF747CDFAB5D7?sharingId=9A48B25EE15E6D19"><img src="https://img.shields.io/badge/-AB--900-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" />
-<img src="https://img.shields.io/badge/SC--900-In%20Progress-yellow?&style=for-the-badge&logo=microsoft&logoColor=white" />
-<img src="https://img.shields.io/badge/MD--102-In%20Progress-yellow?&style=for-the-badge&logo=microsoft&logoColor=white" />    
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/CallistoRizzo/9663CBF4BB34C880?sharingId=9A48B25EE15E6D19"><img src="https://img.shields.io/badge/-SC--900-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" />
+<img src="https://img.shields.io/badge/SC--300-In%20Progress-yellow?&style=for-the-badge&logo=microsoft&logoColor=white" />    
 </div>
 
 ## Tools
